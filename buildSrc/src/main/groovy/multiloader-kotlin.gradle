@@ -1,0 +1,22 @@
+plugins {
+    id 'multiloader-common'
+    id 'org.jetbrains.kotlin.jvm'
+}
+
+kotlin {
+    jvmToolchain(Integer.parseInt(java_version))
+}
+
+tasks.named('compileKotlin').configure {
+    compilerOptions {
+        freeCompilerArgs.addAll('-Xjvm-default=all')
+    }
+}
+
+tasks.named('compileJava').configure {
+    dependsOn(tasks.named('compileKotlin'))
+}
+
+tasks.named('sourcesJar').configure {
+    dependsOn(tasks.named('compileKotlin'))
+}

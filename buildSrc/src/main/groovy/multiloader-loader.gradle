@@ -1,0 +1,50 @@
+plugins {
+    id 'multiloader-common'
+    id 'org.jetbrains.kotlin.jvm'
+}
+
+kotlin {
+    jvmToolchain(Integer.parseInt(java_version))
+}
+
+tasks.named('compileKotlin').configure {
+    compilerOptions {
+        freeCompilerArgs.addAll('-Xjvm-default=all')
+    }
+}
+
+configurations {
+    commonSources {
+        canBeResolved = true
+    }
+    commonResources {
+        canBeResolved = true
+    }
+}
+
+dependencies {
+    compileOnly(project(':common')) {
+        capabilities {
+            requireCapability "$group:$mod_id"
+        }
+    }
+    commonSources project(path: ':common', configuration: 'commonSources')
+    commonResources project(path: ':common', configuration: 'commonResources')
+}
+
+tasks.named('compileKotlin').configure {
+    dependsOn(configurations.commonSources)
+    source(configurations.commonSources)
+}
+
+processResources {
+    dependsOn(configurations.commonResources)
+    from(configurations.commonResources)
+}
+
+tasks.named('sourcesJar', Jar).configure {
+    dependsOn(configurations.commonSources)
+    from(configurations.commonSources)
+    dependsOn(configurations.commonResources)
+    from(configurations.commonResources)
+}

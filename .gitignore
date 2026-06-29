@@ -1,0 +1,24 @@
+.gradle/
+build/
+bin/
+out/
+run/
+runs/
+*.iml
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+
+# Loom
+fabric/.gradle/
+fabric/build/
+neoforge/.gradle/
+neoforge/build/
+common/.gradle/
+common/build/
+
+# OS
+.DS_Store
+Thumbs.db

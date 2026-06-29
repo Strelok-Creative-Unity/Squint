@@ -1,0 +1,39 @@
+{
+  "enabled": true,
+  "disableDistanceLimit": false,
+  "extendEntityRenderDistance": true,
+  "globalMultiplier": 1.0,
+  "debugOverlay": false,
+  "signTextDistance": 128,
+  "maxConcurrentRenders": 512,
+  "distances": {
+    "sign": 128,
+    "hangingSign": 128,
+    "chest": 96,
+    "enderChest": 96,
+    "banner": 160,
+    "skull": 96,
+    "other": 96
+  },
+  "entityDistances": {
+    "painting": 128,
+    "itemFrame": 128,
+    "mob": 128,
+    "other": 96
+  },
+  "entityConcurrentLimits": {
+    "mob": 64,
+    "painting": 48,
+    "itemFrame": 48,
+    "other": 64
+  },
+  "adaptiveFps": {
+    "enabled": true,
+    "targetFps": 60,
+    "reductionPercent": 10,
+    "reductionStepIntervalSeconds": 1,
+    "recoveryIntervalSeconds": 30,
+    "recoveryGraceSeconds": 2
+  },
+  "overrides": {}
+}

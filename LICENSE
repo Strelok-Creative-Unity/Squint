@@ -1,0 +1,89 @@
+Squint - License Agreement
+
+Copyright (c) 2026 Throw New Error ("the author"). All rights reserved.
+
+This agreement applies to Squint (compiled jars, source code, and
+documentation). Minecraft, NeoForge, Fabric, and their dependencies are
+governed by their own licenses.
+
+Contact for permissions and commercial licensing: therror@justcoders.ru
+
+---
+
+YOU ARE ALLOWED TO
+
+* Play Minecraft with Squint installed (single-player, multiplayer,
+  and on servers you use or operate).
+
+* Use Squint for screenshots, videos, streams, and other content
+  creation (including monetized videos and streams, subject to Mojang's EULA).
+
+* Modify Squint for personal use only. Personal modifications must
+  not be published or distributed.
+
+* Include the official, unmodified Squint jar in a modpack when all
+  of the following apply:
+  - The modpack is distributed only through CurseForge, Modrinth, or another
+    platform the author has approved in writing.
+  - You credit "Squint" and "Throw New Error" on the modpack page.
+  - You link to the author's official project or download page when possible.
+  - The jar file name and mod id (squint) are not renamed or misrepresented.
+  - You use a current release version of the mod when the modpack is published.
+  - The jar is not modified unless the author has given written permission.
+
+* Develop another mod that depends on Squint for private or local
+  testing, using a copy obtained from the author or an official distribution.
+
+---
+
+YOU ARE NOT ALLOWED TO
+
+* Host or redistribute Squint (jar or source) on your own site,
+  file host, or mirror without the author's written permission. If you want
+  to provide a download, link to the author's official CurseForge, Modrinth,
+  GitHub release, or other page designated by the author.
+
+* Publish or distribute a modified or forked version of Squint
+  (including public Git repositories with changed code) without written
+  permission from the author.
+
+* Claim Squint or its code as your own, or rebrand it without
+  permission.
+
+* Use monetized URL shorteners (or similar) that earn money from links to
+  downloads of Squint.
+
+* Use Squint in any commercial context without written permission.
+  This includes, but is not limited to: paid mods or addons, modpacks or
+  bundles sold for money, server networks where access or perks are sold for
+  real money, or redistributing the mod as part of a paid product.
+
+* Bundle a modified Squint jar in a public mod or modpack without
+  written permission.
+
+---
+
+MOD DEVELOPERS
+
+If you release a public mod or modpack that includes or depends on Squint:
+
+* Do not upload a copy of Squint to your own download page unless the
+  author has permitted it. Prefer listing it as a required or optional
+  dependency and pointing players to the official download.
+
+* If you include the jar in your modpack, follow the modpack rules in
+  "YOU ARE ALLOWED TO" above.
+
+* Integrating Squint's source into another mod's codebase (merging sources)
+  or republishing it as your own mod requires written permission.
+
+---
+
+DISCLAIMER
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. THE AUTHOR IS NOT LIABLE FOR ANY CLAIM ARISING FROM USE OF THE
+SOFTWARE.
+
+This license document must be included in all substantial copies of Squint
+distributed with permission.

@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "mod.squint.mixin",
+  "refmap": "${mod_id}.refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EntityTypeMixin"
+  ],
+  "client": [
+    "BlockEntityRenderDispatcherMixin",
+    "BlockEntityRenderDispatcherPrepareMixin",
+    "EntityRenderDistanceMixin",
+    "EntityRenderDispatcherMixin",
+    "EntityRenderDispatcherPrepareMixin",
+    "EntityRendererMixin",
+    "SignRendererMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
